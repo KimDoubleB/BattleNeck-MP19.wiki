@@ -20,9 +20,17 @@
 
 ## [7. Member information & Timeline]
 
-#### Hwang byunghoon[hig97@naver.com] -> GUI(XML) development, Check the open source
-#### Kim bobae[tree9295@gmail.com] -> Android(JAVA) development, Review the idea, Technicalization
-#### Kang beonghyun[zxcvb8802@naver.com] -> Check necessary techniqueSuggest idea, Technicalization, Documentation
+### Hwang byunghoon
+####[hig97@naver.com]
+GUI(XML) development, Check the open source
+
+### Kim bobae
+####[tree9295@gmail.com]
+Android(JAVA) development, Review the idea, Technicalization
+
+### Kang beonghyun
+####[zxcvb8802@naver.com]
+Check necessary techniqueSuggest idea, Technicalization, Documentation
 
 
 
