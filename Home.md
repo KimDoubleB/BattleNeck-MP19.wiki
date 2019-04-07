@@ -2,6 +2,7 @@
 
 ## 1. The title
 ### Cash Neck
+![cashNeck](https://postfiles.pstatic.net/MjAxOTA0MDhfMTgx/MDAxNTU0NjU5Njg3MzI0.iCZtjvRyU30o6B5JVs7cs4jamv9Q737k8tQtbh7Jj2Mg.vjpDAxY_qPoTVLGI9hyjZKEOr2PqJcQWewu83CSA7pQg.PNG.tree9295/cashneckimage.png?type=w580)
 
 ## 2. Main goal
 >* We want to prevent accidents that may occur due to smartphone addiction problems such as Smombie.
