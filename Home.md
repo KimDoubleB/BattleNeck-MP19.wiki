@@ -23,12 +23,28 @@
 
 ## [5. Used technology for implementation]
 
->* Imoji technique: Using camera, face recognition and AR, you can use own character
->* Gyro sensor manipulating technique: By using the gyro sensor, motion is recognized through the rotation angle and tilt of the rotating object
->* Blurred screen technique: Blur effect that can apply on Camera and UI. Gaussian weights was taken from object by using SuperBlur and SuperBlurFast.
->* Point system: Using Sku or library,InAppBilling, User can buy something by points or coin
+### Imoji technique
+>* Using camera, face recognition and AR, you can use own character
+
+### Gyro sensor manipulating technique
+>* By using the gyro sensor, motion is recognized through the rotation angle and tilt of the rotating object
+
+### Blurred screen technique
+>* Blur effect that can apply on Camera and UI. Gaussian weights was taken from object by using SuperBlur and SuperBlurFast.
+
+### Point system
+>* Using Sku or library,InAppBilling, User can buy something by points or coin
 
 ## [6. Key features]
+
+### Blocking screen
+>* If you use your cell phone in an incorrect posture, block the screen until you are in the correct posture.
+
+### Rewarding coin
+>* Rewards motivate you to use your phone in a proper posture and you can continue to use our app.
+
+### Familiar UI
+>* When using a phone in an incorrect posture, our app can tells the condition through a character
 
 ## [7. Member information & Timeline]
 
