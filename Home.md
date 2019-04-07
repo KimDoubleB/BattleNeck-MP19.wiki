@@ -1,4 +1,5 @@
-# [Software department] Mobile Programming Team
+# [Software department]
+# Mobile Programming Team
 
 ## **1. The title**
 ### Cash Neck
