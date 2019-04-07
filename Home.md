@@ -24,10 +24,10 @@
 ## [5. Used technology for implementation]
 
 ### Imoji technique
->* Using camera, face recognition and AR, you can use own character
+##### Using camera, face recognition and AR, you can use own character
 
 ### Gyro sensor manipulating technique
->* By using the gyro sensor, motion is recognized through the rotation angle and tilt of the rotating object
+##### By using the gyro sensor, motion is recognized through the rotation angle and tilt of the rotating object
 
 ### Blurred screen technique
 >* Blur effect that can apply on Camera and UI. Gaussian weights was taken from object by using SuperBlur and SuperBlurFast.
