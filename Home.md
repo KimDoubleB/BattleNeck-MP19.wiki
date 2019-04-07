@@ -13,9 +13,18 @@
 >* Also, if users are constantly using their smartphone in the right posture, users can earn points. So users can continue to use smartphone in the correct posture.
 
 ## [4. Contents]
-
+![contents](https://postfiles.pstatic.net/MjAxOTA0MDhfMjA5/MDAxNTU0NjU5Njg3MzQ4.O00apQc16lCMM9Q10V4Zjgmovu6Vhx5eFKHcEs5nmEAg.G86_OkW1Ecizcl4-UGXzjkZnJpMvdFESFrCPP6qL_Xkg.PNG.tree9295/%EC%8B%9C%EB%82%98%EB%A6%AC%EC%98%A4.PNG?type=w580)
 ## [5. Used technology for implementation]
 
 ## [6. Key features]
 
 ## [7. Member information & Timeline]
+
+### Hwang byunghun<hig97@naver.com> - GUI(XML) development, Check the open source
+### Kim bobae<tree9295@gmail.com> - Android(JAVA) development, Review the idea, Technicalization
+### Kang byunghyun<zxcvb8802@naver.com> - Check necessary techniqueSuggest idea, Technicalization
+Documentation
+
+
+
+![timeline](https://postfiles.pstatic.net/MjAxOTA0MDhfOSAg/MDAxNTU0NjU5Njg3MzI1.fpTkMv8NAMMnzNJ7UTAO2E0JUFqv4067NnyvPT81Fysg.iahLK4IxNrNNDNu-qMOko5JlY12uHdGrmUKQ1_ItIJUg.PNG.tree9295/%ED%83%80%EC%9E%84%EB%9D%BC%EC%9D%B8.PNG?type=w580)
