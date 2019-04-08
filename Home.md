@@ -25,27 +25,27 @@
 ## **5. Used technology for implementation**
 
 ### Imoji technique
-##### -Using camera, face recognition and AR, you can use own character
+##### - Using camera, face recognition and AR, you can use own character
 
 ### Gyro sensor manipulating technique
-##### -By using the gyro sensor, motion is recognized through the rotation angle and tilt of the rotating object
+##### - By using the gyro sensor, motion is recognized through the rotation angle and tilt of the rotating object
 
 ### Blurred screen technique
-##### -Blur effect that can apply on Camera and UI. Gaussian weights was taken from object by using SuperBlur and SuperBlurFast.
+##### - Blur effect that can apply on Camera and UI. Gaussian weights was taken from object by using SuperBlur and SuperBlurFast.
 
 ### Point system
-##### -Using Sku or library,InAppBilling, User can buy something by points or coin
+##### - Using Sku or library,InAppBilling, User can buy something by points or coin
 
 ## **6. Key features**
 ![key](https://postfiles.pstatic.net/MjAxOTA0MDhfMjU5/MDAxNTU0NjYwODc3MTEx.flXWcsqRgnYZ4y-uyPbN6u5wDApRbUjMc0e5ajRDcB0g.ha8x9yD_9Zz6kWbwe3-nEXjMI9GJ8pMuPJ657orOt6kg.PNG.tree9295/1.PNG?type=w580)
 ### Familiar UI
-##### When using a phone in an incorrect posture, our app can tells the condition through a character
+##### - When using a phone in an incorrect posture, our app can tells the condition through a character
 
 ### Blocking screen
-##### If you use your cell phone in an incorrect posture, block the screen until you are in the correct posture.
+##### - If you use your cell phone in an incorrect posture, block the screen until you are in the correct posture.
 
 ### Rewarding coin
-##### Rewards motivate you to use your phone in a proper posture and you can continue to use our app.
+##### - Rewards motivate you to use your phone in a proper posture and you can continue to use our app.
 
 ## **7. Member information & Timeline**
 
