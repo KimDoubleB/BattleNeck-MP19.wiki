@@ -38,14 +38,15 @@
 
 ## **6. Key features**
 ![Hello](https://postfiles.pstatic.net/MjAxOTA0MDhfMTI4/MDAxNTU0Njg2NzU0MTky.WO5tJf_0g-xF3sIQSpQ3PHLsPR8Cl_Qt84RD_hcgZ3Ug.S0GDhU0ueFRU_fyTRcDJie9LWK2spz5kSmYQ5Q3ncB0g.PNG.tree9295/tech.PNG?type=w580)
-### Familiar UI
-##### - When using a phone in an incorrect posture, our app can tells the condition through a character
 
 ### Blocking screen
 ##### - If you use your cell phone in an incorrect posture, block the screen until you are in the correct posture.
 
 ### Rewarding coin
 ##### - Rewards motivate you to use your phone in a proper posture and you can continue to use our app.
+
+### Familiar UI
+##### - When using a phone in an incorrect posture, our app can tells the condition through a character
 
 ## **7. Member information & Timeline**
 
