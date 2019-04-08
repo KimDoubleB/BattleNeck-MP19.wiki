@@ -37,7 +37,7 @@
 ##### - Using Sku or library,InAppBilling, User can buy something by points or coin
 
 ## **6. Key features**
-![](https://blog.naver.com/PostView.nhn?blogId=tree9295&logNo=221508042698&redirect=Dlog&widgetTypeCall=true&directAccess=false#)
+![Hello](https://blog.naver.com/PostView.nhn?blogId=tree9295&logNo=221508042698&redirect=Dlog&widgetTypeCall=true&directAccess=false#)
 ### Familiar UI
 ##### - When using a phone in an incorrect posture, our app can tells the condition through a character
 
