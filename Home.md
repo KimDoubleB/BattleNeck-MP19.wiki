@@ -1,31 +1,32 @@
-# [Software department]
-# Mobile Programming Team
+# [SW dept] 2019 - Mobile Programming
 
 ## **1. The title**
 ### Cash Neck
-![cashNeck](https://postfiles.pstatic.net/MjAxOTA0MDhfMTgx/MDAxNTU0NjU5Njg3MzI0.iCZtjvRyU30o6B5JVs7cs4jamv9Q737k8tQtbh7Jj2Mg.vjpDAxY_qPoTVLGI9hyjZKEOr2PqJcQWewu83CSA7pQg.PNG.tree9295/cashneckimage.png?type=w580)
+![cashNeck](https://postfiles.pstatic.net/MjAxOTA0MTNfMTY4/MDAxNTU1MTUzNzU2ODQw.UPksOcgRcJdEnO8cl88VOZdjDb-ncOvuehRpBbsJ-9Ig.huasy5Ikv49T0EvLYrSujAzQxzMt6JXkohAJSkbi_Dkg.PNG.tree9295/KakaoTalk_20190413_120653030.png?type=w580)
 
 ## **2. Main goal**
->* We want to prevent accidents that may occur due to smartphone addiction problems such as Smombie.
->* We want to solve the problem of text neck (Turtle neck syndrome) caused by misuse of smartphone.
+There are two problems that arise from using a cell phone in the wrong posture.
+1. Text neck
+- We want to solve the problem of text neck (Turtle neck syndrome) caused by misuse of smartphone.
+2. Visibility & Accident
+- Leaning your head down and concentrating on your cell phone is a very big challenge in securing visibility. Our application will help to ensure visibility by changing to the correct posture and help to reduce the accident rate.
 
 ## **3. Brief description of project**
 >* The cash neck checks the data of the smartphone gyro sensor of the user and if the smartphone is used in the wrong posture, it blocks the screen of the smartphone and induces the user to use the smartphone in the correct posture.
->* Also, if users are constantly using their smartphone in the right posture, users can earn points. So users can continue to use smartphone in the correct posture.
+>* In order to motivate users to continue to use, we will introduce a ranking system to the application. It will help people keep their right posture by making them compete and rank.
 
 ## **4. Contents**
-![contents](https://postfiles.pstatic.net/MjAxOTA0MDhfMjA5/MDAxNTU0NjU5Njg3MzQ4.O00apQc16lCMM9Q10V4Zjgmovu6Vhx5eFKHcEs5nmEAg.G86_OkW1Ecizcl4-UGXzjkZnJpMvdFESFrCPP6qL_Xkg.PNG.tree9295/%EC%8B%9C%EB%82%98%EB%A6%AC%EC%98%A4.PNG?type=w580)
+![contents](https://postfiles.pstatic.net/MjAxOTA0MTNfMTY0/MDAxNTU1MTUzNzExNzc0.35Vrp3UvDkmZiY6q9dVZhoCaNcd4ieX77pJ3-m2dMY0g.dQm7VdSUjlctoJTnEgzODeWnxU8mlYeXx-nJk9A00K8g.PNG.tree9295/123.PNG?type=w580)
 
 1. The user first creates an emoji with his or her own picture.
 2. When you use your phone in a bad position, you can't see the screen of your smartphone.
-3. If you use your phone in a good position, the coin will be saved in the cash neck app as a reward for the position.
-4. If you collect a certain amount of coin, you can buy something on the shopping list.
-5. As the above scenario repeats, users will take care of both health and happiness.
+3. If you use your phone in a good position, the point will be saved in the battle neck app as a reward for the position.
+4. If you accumulate points, your rankings will rise and you will be able to compete with people.
 
 ## **5. Used technology for implementation**
 
-### Emoji technique
-##### - Using camera, face recognition and AR, you can use own character
+### Image processing technique
+##### - Using camera, face recognition and you can use own face character
 
 ### Gyro sensor manipulating technique
 ##### - By using the gyro sensor, motion is recognized through the rotation angle and tilt of the rotating object
@@ -33,17 +34,17 @@
 ### Blurred screen technique
 ##### - Blur effect that can apply on Camera and UI. Gaussian weights was taken from object by using SuperBlur and SuperBlurFast.
 
-### Point system
-##### - Using Sku or library,InAppBilling, User can buy something by points or coin
+### Database for ranking system
+##### - In order to introduce a ranking system for giving motivation, a database is needed to continuously store people's correct postural time.
 
 ## **6. Key features**
-![Hello](https://postfiles.pstatic.net/MjAxOTA0MDhfMTI4/MDAxNTU0Njg2NzU0MTky.WO5tJf_0g-xF3sIQSpQ3PHLsPR8Cl_Qt84RD_hcgZ3Ug.S0GDhU0ueFRU_fyTRcDJie9LWK2spz5kSmYQ5Q3ncB0g.PNG.tree9295/tech.PNG?type=w580)
+![Hello](https://postfiles.pstatic.net/MjAxOTA0MTNfMTky/MDAxNTU1MTU0MTAwNjQ0.nJCew8lrS4xK-OgzeQ0_24IcUAtOsYrKsiCfcEBYmrIg.fNjuMHUHCNWipr0Dpst-fgubZzgoXdq26MUvAHI3b_Qg.PNG.tree9295/123213.PNG?type=w580)
 
 ### Blocking screen
 ##### - If you use your cell phone in an incorrect posture, block the screen until you are in the correct posture.
 
-### Rewarding coin
-##### - Rewards motivate you to use your phone in a proper posture and you can continue to use our app.
+### Motivation Ranking
+##### - Introducing a ranking system to drive the user's motivation
 
 ### Familiar UI
 ##### - When using a phone in an incorrect posture, our app can tells the condition through a character
