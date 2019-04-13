@@ -1,8 +1,8 @@
 # [SW dept] 2019 - Mobile Programming
 
 ## **1. The title**
-### Cash Neck
-![cashNeck](https://postfiles.pstatic.net/MjAxOTA0MTNfMTY4/MDAxNTU1MTUzNzU2ODQw.UPksOcgRcJdEnO8cl88VOZdjDb-ncOvuehRpBbsJ-9Ig.huasy5Ikv49T0EvLYrSujAzQxzMt6JXkohAJSkbi_Dkg.PNG.tree9295/KakaoTalk_20190413_120653030.png?type=w580)
+### Battle Neck
+![battleNeck](https://postfiles.pstatic.net/MjAxOTA0MTNfMTY4/MDAxNTU1MTUzNzU2ODQw.UPksOcgRcJdEnO8cl88VOZdjDb-ncOvuehRpBbsJ-9Ig.huasy5Ikv49T0EvLYrSujAzQxzMt6JXkohAJSkbi_Dkg.PNG.tree9295/KakaoTalk_20190413_120653030.png?type=w580)
 
 ## **2. Main goal**
 There are two problems that arise from using a cell phone in the wrong posture.
@@ -12,7 +12,7 @@ There are two problems that arise from using a cell phone in the wrong posture.
 - Leaning your head down and concentrating on your cell phone is a very big challenge in securing visibility. Our application will help to ensure visibility by changing to the correct posture and help to reduce the accident rate.
 
 ## **3. Brief description of project**
->* The cash neck checks the data of the smartphone gyro sensor of the user and if the smartphone is used in the wrong posture, it blocks the screen of the smartphone and induces the user to use the smartphone in the correct posture.
+>* The battle neck checks the data of the smartphone gyro sensor of the user and if the smartphone is used in the wrong posture, it blocks the screen of the smartphone and induces the user to use the smartphone in the correct posture.
 >* In order to motivate users to continue to use, we will introduce a ranking system to the application. It will help people keep their right posture by making them compete and rank.
 
 ## **4. Contents**
