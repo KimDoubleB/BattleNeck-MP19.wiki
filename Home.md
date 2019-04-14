@@ -51,8 +51,7 @@ There are two problems that arise from using a cell phone in the wrong posture.
 
 ## **7. Difference between other apps**
 ![differ](https://postfiles.pstatic.net/MjAxOTA0MTRfMTUw/MDAxNTU1MjExMDM1MDQ5.n2eqd2GugclIrShRvTGnsLztDXY1VZucNQChUPBp31Qg.45Cm-Yf7PlREoNjSzAC54B0v2nBn801fnDMivOiotVAg.PNG.tree9295/123.PNG?type=w580)
-#### They are not easy to motivate users. 
-#### Also, easy to delete.
+#### They are not easy to motivate users. So, easy to delete.
 
 ## **8. Member information & Timeline**
 
